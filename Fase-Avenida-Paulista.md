@@ -1,0 +1,2 @@
+Nossa fase será na Avenida Paulista com o objetivo de pichar os prédios dela.
+Assim que começa a fase o personagem terá que fugir do policial enquanto picha os prédios, porém se o policial o prender ou ser atropelado pelos carros que estão passando na Avenida, o jogador irá perder e terá que reiniciar a fase. Quando completar as 15 pichações, o jogador poderá avançar de fase.
